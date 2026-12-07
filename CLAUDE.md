@@ -29,6 +29,7 @@ teaching.html         Supervision, teaching, selected talks
 news.html             Full news archive (Home shows the newest 5)
 style.css             All styles (CSS variables in :root)
 script.js             Mobile nav, footer year, Leaflet map data (collaborations page)
+hero.js               Home hero animation (canvas): H atom passes X→Y, bond = orange lens + 2 electrons
 publications.js       Filters + "Show graphical abstracts" toggle (publications page)
 data/publications.json   SINGLE SOURCE OF TRUTH for the publication list
 data/tocs.json           DOI -> graphical abstract (local filename or direct URL)
@@ -72,6 +73,6 @@ Graphical abstracts: 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). 
 - **Saarland stays**: keep as in the proposal (2020, 2022) but Martí thinks the first may be 2021 (first HPC-Europa3 fellowship) — recheck.
 - ISIS / Oviedo / Sorbonne / RWTH notes are inferred from the CVA — Martí will check. Salerno is listed with no person/topic (none needed).
 - APOST-3D GitHub link added: https://github.com/mgimferrer/APOST3D
-- **Home hero figure**: Martí wants to replace the static "overlapping atomic densities" image (assets/research-fig-cba.png) with an animation of an H-atom bond forming/breaking with density going from bonded to broken (brainstorming, see conversation).
+- **Home hero**: DONE 2026-12-07 — animated canvas (hero.js, option D1 dark; light variant via `data-theme="light"` on `#hero-anim`). Respects prefers-reduced-motion (starts paused, Play button); noscript fallback = old static figure assets/research-fig-cba.png (still used on Research page and Home card).
 - Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
 - Old files kept: `assets/MGimf-2025-Photo.png` (unused), `scripts/fetch-tocs.py`.

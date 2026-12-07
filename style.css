@@ -155,3 +155,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{header,footer,.filters,.burger{display:none}body{background:#fff}.pagehead{background:none}}
 
+
+/* Home hero animation */
+.heroanim{padding:14px}
+.hero-canvas{width:100%;height:auto;display:block;border-radius:14px}
+.hero-meter{display:flex;gap:10px;align-items:center;margin-top:10px;font:12px/1.2 var(--sans,system-ui,sans-serif);color:var(--soft)}
+.hero-meter .cap{min-width:122px;font-weight:600;color:var(--ink)}
+.hero-meter .bar{flex:1;height:6px;border-radius:3px;background:var(--rule);overflow:hidden}
+.hero-meter .bar i{display:block;height:100%;width:0}
+.hero-meter .a{background:var(--ink)}.hero-meter .b{background:var(--orange)}
+.hero-meter .pp{font:inherit;padding:3px 10px;border:1px solid var(--rule);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+.hero-meter .pp:hover{border-color:var(--orange)}
+@media(max-width:600px){.hero-meter{flex-wrap:wrap}.hero-meter .cap{min-width:100%}}
