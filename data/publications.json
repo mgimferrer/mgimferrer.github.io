@@ -486,7 +486,7 @@
       "issue": "17",
       "first_page": "",
       "last_page": "",
-      "article_number": "174104",
+      "article_number": "172502",
       "title": "APOST-3D: Chemical Concepts from Wavefunction Analysis",
       "authors": [
         "Salvador, P.",
@@ -729,6 +729,27 @@
         "Schröder, B.",
         "Gimferrer, M.",
         "Mata, R. A."
+      ]
+    },
+    {
+      "num": 35,
+      "doi": "10.1021/acscatal.6c06355",
+      "corresponding_author": true,
+      "year": 2026,
+      "journal_full": "ACS Catalysis",
+      "journal_abbr": "ACS Catal.",
+      "volume": "",
+      "issue": "",
+      "first_page": "",
+      "last_page": "",
+      "article_number": "",
+      "title": "Mechanistic Insights into Ni(I)–Isocyanide Catalyzed Cross-Coupling Reactions: A Density Functional Theory Study of Reactivity and Selectivity",
+      "authors": [
+        "Ahmad, A.",
+        "Gimferrer, M.",
+        "Posada-Pérez, S.",
+        "Monreal-Corona, R.",
+        "Poater, A."
       ]
     }
   ]

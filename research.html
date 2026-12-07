@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Martí Gimferrer</title>
+<meta name="description" content="Research lines: chemical bonding analysis, nuclear quantum effects, and machine learning and structure refinement.">
+<meta property="og:title" content="Research — Martí Gimferrer">
+<meta property="og:description" content="Research lines: chemical bonding analysis, nuclear quantum effects, and machine learning and structure refinement.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mgimferrer.github.io/research.html">
+<meta name="theme-color" content="#faf7f1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html">Martí Gimferrer</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav" id="burger">☰</button>
+  <nav id="nav" aria-label="Primary"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">M. Gimferrer</a></li><li><a href="research.html" class="on" aria-current="page">Research</a></li><li><a href="publications.html">Publications</a></li><li><a href="software.html">Software</a></li><li><a href="collaborations.html">Collaborations</a></li><li><a href="teaching.html">Teaching</a></li><li><a class="ext" href="https://github.com/mgimferrer" rel="noopener">GitHub&nbsp;↗</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="pagehead"><div class="wrap"><div class="label"><i></i>Research</div><h1>Research lines</h1><p class="sub">The common thread: first understand the chemical phenomenon, then find — or build — the computational tool that provides the insight.</p></div></div>
+  <div class="wrap">
+    <div class="rsec"><div class="im"><img src="assets/research-fig-cba.png" alt=""></div><div>
+      <h2>Chemical bonding analysis</h2>
+      <p style="color:var(--soft)">A central theme is the development of quantum-chemical tools to extract chemical bonding information from electronic wavefunctions: rigorous strategies to assign oxidation states, fragment-orbital localisation, and energy decompositions into atomic and interatomic contributions. These tools are collected in the open-source <a href="software.html">APOST-3D</a> code and integrated into Q-Chem.</p>
+      <div class="chips"><span class="chip">OSLO</span><span class="chip">Effective fragment orbitals</span><span class="chip">EDA + IQA</span></div>
+      <div class="kp-h">Key publications</div>
+      <ul class="kp">
+        <li><b>Gimferrer</b>, Aldossary, Salvador, Head-Gordon, <i>J. Chem. Theory Comput.</i> 18, 309 (2022) — <a href="https://doi.org/10.1021/acs.jctc.1c01011" rel="noopener">DOI</a></li>
+        <li><b>Gimferrer</b> et al., <i>Chem. Sci.</i> 13, 6583 (2022) — <a href="https://doi.org/10.1039/D2SC01401G" rel="noopener">DOI</a></li>
+        <li><b>Gimferrer</b>, Danés, Andrada, Salvador, <i>J. Chem. Theory Comput.</i> 19, 3469 (2023) — <a href="https://doi.org/10.1021/acs.jctc.3c00143" rel="noopener">DOI</a></li>
+        <li>Salvador et al., <i>J. Chem. Phys.</i> 160, 172502 (2024) — <a href="https://doi.org/10.1063/5.0206187" rel="noopener">DOI</a></li>
+        <li><b>Gimferrer</b>, <i>Theor. Chem. Acc.</i> 145, 74 (2026) — <a href="https://doi.org/10.1007/s00214-026-03322-9" rel="noopener">DOI</a></li>
+      </ul>
+    </div></div>
+
+    <div class="rsec"><div class="im"><img src="assets/research-fig1.png" alt=""></div><div>
+      <h2>Nuclear quantum effects</h2>
+      <p style="color:var(--soft)">For light nuclei such as hydrogen, the Born–Oppenheimer approximation breaks down. Together with the Mata group I develop and apply multicomponent methods — in particular Nuclear–Electronic Orbital (NEO) theory — that treat electrons and selected nuclei on the same quantum-mechanical footing. A single NEO calculation provides both electronic and nuclear densities, which allows coupling with chemical bonding analysis.</p>
+      <div class="chips"><span class="chip r">NEO-DFT</span><span class="chip r">Protonic densities</span><span class="chip">Quantum chemical topology</span></div>
+      <div class="kp-h">Key publications</div>
+      <ul class="kp">
+        <li><b>Gimferrer</b>, Hasecke, Bödecker, Mata, <i>Chem. Sci.</i> 16, 11002 (2025) — <a href="https://doi.org/10.1039/D5SC02165K" rel="noopener">DOI</a></li>
+        <li>Hasecke, Breitenbach, <b>Gimferrer</b>, Oswald, Mata, <i>J. Phys. Chem. A</i> 129, 3560 (2025) — <a href="https://doi.org/10.1021/acs.jpca.5c00382" rel="noopener">DOI</a></li>
+        <li><b>Gimferrer</b>, Martín Pendás, <i>J. Chem. Phys.</i> 164, 164105 (2026) — <a href="https://doi.org/10.1063/5.0326182" rel="noopener">DOI</a></li>
+        <li>Schiebel, Schröder, <b>Gimferrer</b>, Mata, <i>J. Chem. Phys.</i> 165, 114302 (2026) — <a href="https://doi.org/10.1063/5.0346413" rel="noopener">DOI</a></li>
+      </ul>
+    </div></div>
+
+    <div class="rsec"><div class="im"><img src="assets/research-fig2-crop.png" alt=""></div><div>
+      <h2>Machine learning &amp; structure refinement</h2>
+      <p style="color:var(--soft)">Robust chemical bonding descriptors are essential for machine-learning models that give the right answer for the right reason. I connect descriptors developed over the years with ML to improve our understanding of reactivity and catalysis. In parallel, I work on quantum-chemical scattering factors that encode bonding and polarisation for X-ray diffraction refinement, in collaboration with the MPI for Multidisciplinary Sciences and RWTH Aachen.</p>
+      <div class="chips"><span class="chip">Bonding descriptors</span><span class="chip">TFVC atoms</span><span class="chip">Catalysis</span></div>
+      <div class="kp-h">Key publications</div>
+      <ul class="kp">
+        <li>Tomasini, Caporaso, <b>Gimferrer</b>, Poater, <i>Coord. Chem. Rev.</i> 550, 217383 (2026) — <a href="https://doi.org/10.1016/j.ccr.2025.217383" rel="noopener">DOI</a></li>
+        <li>Ahmad, <b>Gimferrer</b>, Posada-Pérez, Monreal-Corona, Poater, <i>ACS Catal.</i> (2026) — <a href="https://doi.org/10.1021/acscatal.6c06355" rel="noopener">DOI</a></li>
+        <li>Monreal-Corona et al., <i>Appl. Surf. Sci.</i> 698, 163050 (2025) — <a href="https://doi.org/10.1016/j.apsusc.2025.163050" rel="noopener">DOI</a></li>
+      </ul>
+    </div></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div><b>Martí Gimferrer</b><br>Institut für Physikalische Chemie<br>Georg-August-Universität Göttingen<br>Tammannstr. 6 · 37077 Göttingen, Germany</div>
+  <div><b>Contact</b><br><a href="mailto:marti.gimferrerandres@uni-goettingen.de">marti.gimferrerandres@uni-goettingen.de</a><br><a href="https://orcid.org/0000-0001-5222-2201" rel="noopener">ORCID 0000-0001-5222-2201</a></div>
+  <div><b>Elsewhere</b><br><a href="https://scholar.google.com/citations?user=Ib8HIWoAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a> · <a href="https://github.com/mgimferrer" rel="noopener">GitHub</a><br><a href="https://www.linkedin.com/in/marti-gimferrer-b71036137" rel="noopener">LinkedIn</a> · <a href="news.html">News</a></div>
+  <div class="small" style="grid-column:1/-1">© <span id="year">2026</span> Martí Gimferrer · plain HTML &amp; CSS, hosted on GitHub Pages</div>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
