@@ -54,7 +54,7 @@ Breakpoints: 900px (burger menu, columns stack), 600px (single column).
 4. Review roles in the script: `REVIEWS = {30, 33}`, `SOFTWARE = {13, 23}` (publication numbers).
 5. Also: add a news item (news.html; and the Home list = newest 5), update key publications in research.html if relevant, then commit and push.
 
-Current state: **35 publications, 15 first author, 7 corresponding (p22, p23, p25, p30, p31, p33, p35)**. p35 = Ahmad et al., ACS Catal. 2026 (DOI 10.1021/acscatal.6c06355); volume/pages not yet in Crossref (RyC CVA says 16, 23651–23660 — verify, then add to JSON). p32 (Dalton Trans.) still "Advance Article". p23 article number fixed to 172502 (was wrong, 2026-12-07).
+Current state: **35 publications, 15 first author, 7 corresponding (p22, p23, p25, p30, p31, p33, p35)**. p35 = Ahmad et al., ACS Catal. 2026 (DOI 10.1021/acscatal.6c06355); vol. 16, pp. 23651–23660 (taken from the ACS page, confirmed by Martí 2026-12-07). p32 (Dalton Trans.) still "Advance Article". p23 article number fixed to 172502 (was wrong, 2026-12-07).
 Graphical abstracts: 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). No TOC for p31/p34 (AIP blocks), p33 (Springer, skipped by choice), p29, p2/p4/p8 (MDPI), p17.
 
 ## Facts to keep consistent (from the submitted RyC 2026 CVA, 7 Dec 2026)
@@ -67,10 +67,11 @@ Graphical abstracts: 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). 
 
 ## Pending / to confirm with Martí
 
-- **CV PDF**: no `assets/cv.pdf` exists. The "Download CV" button on about.html is commented out; enable it once a *public* CV (no ID number, birth date, phone) is added.
-- **Funding amount**: the old site said 362,680 € (total ~2M €); the CVA says 372,680 € under his responsibility, total 1,980,210 €. The new site states no amount until confirmed.
-- **Salerno** collaboration (in CVA) is not shown: person/topic missing. ISIS ("neutron reference data") and Oviedo/Sorbonne descriptions are inferred from the CVA/papers — confirm.
-- Saarbrücken stays use CVA dates (2020, 2022); the old site said "6 months (2021–2022)".
-- Software page: APOST-3D has no GitHub link (URL unknown). Molpro/Q-Chem/Olex2 cards are descriptive only.
-- Optional ideas: show TOC thumbnails on Research page; self-host fonts; add an "Open positions" block when a group exists; make a Spanish version if wanted.
+- **CV PDF**: Martí will generate a public CV later; add nothing until then (button stays commented out in about.html).
+- **Funding amount**: old site 362,680 €; CVA 372,680 € (total 1,980,210 €). Site states no amount until confirmed.
+- **Saarland stays**: keep as in the proposal (2020, 2022) but Martí thinks the first may be 2021 (first HPC-Europa3 fellowship) — recheck.
+- ISIS / Oviedo / Sorbonne / RWTH notes are inferred from the CVA — Martí will check. Salerno is listed with no person/topic (none needed).
+- APOST-3D GitHub link added: https://github.com/mgimferrer/APOST3D
+- **Home hero figure**: Martí wants to replace the static "overlapping atomic densities" image (assets/research-fig-cba.png) with an animation of an H-atom bond forming/breaking with density going from bonded to broken (brainstorming, see conversation).
+- Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
 - Old files kept: `assets/MGimf-2025-Photo.png` (unused), `scripts/fetch-tocs.py`.

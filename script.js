@@ -39,6 +39,7 @@
       { ll: [51.524, -0.040], t: 'stay', p: '<strong>Queen Mary University of London</strong><br>Research stay · 3 months (2015)<br>Nonadiabatic quantum dynamics of excited states<br><em>Group of Dr. Rachel Crespo-Otero · Erasmus+</em>' },
       { ll: [43.361, -5.853], t: 'collab', p: '<strong>Universidad de Oviedo</strong><br>Collaboration with Á. Martín Pendás' },
       { ll: [48.846, 2.356], t: 'collab', p: '<strong>Sorbonne Université</strong><br>Collaboration with J. Contreras-García · invited seminar 2026' },
+      { ll: [40.775, 14.789], t: 'collab', p: '<strong>Università di Salerno</strong><br>Collaboration' },
       { ll: [50.778, 6.065], t: 'collab', p: '<strong>RWTH Aachen</strong><br>Collaboration with F. Kleemiss (NoSpherA2)' },
       { ll: [51.571, -1.308], t: 'collab', p: '<strong>ISIS Neutron and Muon Source</strong><br>Neutron reference data' }
     ];
