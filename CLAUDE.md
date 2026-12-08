@@ -74,7 +74,7 @@ Graphical abstracts are shown by default on publications.html (button hides them
 - **Saarland stays**: keep as in the proposal (2020, 2022) but Martí thinks the first may be 2021 (first HPC-Europa3 fellowship) — recheck.
 - ISIS / Oviedo / Sorbonne / RWTH notes are inferred from the CVA — Martí will check. Salerno is listed with no person/topic (none needed).
 - APOST-3D GitHub link added: https://github.com/mgimferrer/APOST3D
-- **News wording**: Martí wants warmer, joyful but simple news texts (e.g. "Our work on ... has been published in ACS Catalysis!"). Proposals were sent 2026-12-08; apply once he picks (news.html + Home list in index.html).
+- **News wording**: DONE 2026-12-08, warm but simple tone (all 14 items rewritten by Martí's request). Keep this tone for new items (news.html full list; Home shows the newest 5 in index.html).
 - **Collaborations list** (2026-12-08): Göttingen (Alcarazo, Meyer, Mata, M. Fischer), MPI-NAT (Chari, Jayatilaka), Girona (Salvador, Poater), UC Berkeley (Head-Gordon), Oviedo, Sorbonne, RWTH Aachen. Salerno and ISIS removed. Possibly missing: Andrada (Saarland), Solà (Girona), Matito, Crespo-Otero, Montero-Campillo (asked Martí).
 - **Home hero**: DONE 2026-12-07 — animated canvas (hero.js, option D1 dark; light variant via `data-theme="light"` on `#hero-anim`). Respects prefers-reduced-motion (starts paused, Play button); noscript fallback = old static figure assets/research-fig-cba.png (still used on Research page and Home card).
 - Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
