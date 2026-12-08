@@ -25,30 +25,39 @@
     });
   });
 
-  // Graphical abstracts: images are only added (and downloaded) when requested.
+  // Graphical abstracts: shown by default, can be hidden with the button.
   var toggle = document.getElementById('toc-toggle');
   var wrap = document.getElementById('publist');
   var loaded = false;
+
+  function loadTocs() {
+    if (loaded) return;
+    loaded = true;
+    items.forEach(function (li) {
+      var src = li.getAttribute('data-toc');
+      if (!src) return;
+      var img = document.createElement('img');
+      img.className = 'toc';
+      img.alt = 'Graphical abstract';
+      img.loading = 'lazy';
+      img.src = src;
+      img.addEventListener('error', function () { img.remove(); });
+      li.querySelector('.ref').insertBefore(img, li.querySelector('.ref').firstChild);
+    });
+  }
+
+  function setToc(on) {
+    wrap.parentNode.classList.toggle('showtoc', on);
+    toggle.classList.toggle('on', on);
+    toggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+    toggle.textContent = on ? 'Hide graphical abstracts' : 'Show graphical abstracts';
+    if (on) loadTocs();
+  }
+
   if (toggle && wrap) {
     toggle.addEventListener('click', function () {
-      var on = wrap.parentNode.classList.toggle('showtoc');
-      toggle.classList.toggle('on', on);
-      toggle.setAttribute('aria-pressed', on ? 'true' : 'false');
-      toggle.textContent = on ? 'Hide graphical abstracts' : 'Show graphical abstracts';
-      if (on && !loaded) {
-        loaded = true;
-        items.forEach(function (li) {
-          var src = li.getAttribute('data-toc');
-          if (!src) return;
-          var img = document.createElement('img');
-          img.className = 'toc';
-          img.alt = 'Graphical abstract';
-          img.loading = 'lazy';
-          img.src = src;
-          img.addEventListener('error', function () { img.remove(); });
-          li.querySelector('.ref').insertBefore(img, li.querySelector('.ref').firstChild);
-        });
-      }
+      setToc(!wrap.parentNode.classList.contains('showtoc'));
     });
+    setToc(true);
   }
 })();

@@ -8,6 +8,7 @@ Project reference for AI-assisted development. **Update this file at the end of 
 - **Claude may push** to `origin master` without asking. If the sandbox blocks it (SSH to github.com has been blocked before: `CONNECT github.com:22: Forbidden`), say so and give Martí the command: `git push origin master` from the repo folder.
 - Never publish confidential material. In particular, the **RyC 2026 proposal (PROTOBOND) must not be mentioned on the site** until Martí says so. The site stays English-only.
 - Tone: humble, factual, no hype. Numbers and roles must match the submitted RyC CVA (see "Facts to keep consistent").
+- **Avoid em/en dashes** in all site text (use commas, colons, "to", or a plain hyphen; ranges like 2026-2030 and pages 23651-23660 use hyphens; paper titles stay as published). Group name on the About page: "CCBC group" (not "Prof. Ricardo Mata").
 - Files in the mounted workspace cannot be deleted/renamed by Claude without asking; prefer editing in place.
 
 ## Project overview
@@ -56,7 +57,7 @@ Breakpoints: 900px (burger menu, columns stack), 600px (single column).
 5. Also: add a news item (news.html; and the Home list = newest 5), update key publications in research.html if relevant, then commit and push.
 
 Current state: **35 publications, 15 first author, 7 corresponding (p22, p23, p25, p30, p31, p33, p35)**. p35 = Ahmad et al., ACS Catal. 2026 (DOI 10.1021/acscatal.6c06355); vol. 16, pp. 23651–23660 (taken from the ACS page, confirmed by Martí 2026-12-07). p32 (Dalton Trans.) still "Advance Article". p23 article number fixed to 172502 (was wrong, 2026-12-07).
-Graphical abstracts: 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). No TOC for p31/p34 (AIP blocks), p33 (Springer, skipped by choice), p29, p2/p4/p8 (MDPI), p17.
+Graphical abstracts are shown by default on publications.html (button hides them). 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). No TOC for p31/p34 (AIP blocks), p33 (Springer, skipped by choice), p29, p2/p4/p8 (MDPI), p17.
 
 ## Facts to keep consistent (from the submitted RyC 2026 CVA, 7 Dec 2026)
 
@@ -73,6 +74,8 @@ Graphical abstracts: 22 local files + p30 (Elsevier CDN URL) + p32 (local PNG). 
 - **Saarland stays**: keep as in the proposal (2020, 2022) but Martí thinks the first may be 2021 (first HPC-Europa3 fellowship) — recheck.
 - ISIS / Oviedo / Sorbonne / RWTH notes are inferred from the CVA — Martí will check. Salerno is listed with no person/topic (none needed).
 - APOST-3D GitHub link added: https://github.com/mgimferrer/APOST3D
+- **News wording**: Martí wants warmer, joyful but simple news texts (e.g. "Our work on ... has been published in ACS Catalysis!"). Proposals were sent 2026-12-08; apply once he picks (news.html + Home list in index.html).
+- **Collaborations list** (2026-12-08): Göttingen (Alcarazo, Meyer, Mata, M. Fischer), MPI-NAT (Chari, Jayatilaka), Girona (Salvador, Poater), UC Berkeley (Head-Gordon), Oviedo, Sorbonne, RWTH Aachen. Salerno and ISIS removed. Possibly missing: Andrada (Saarland), Solà (Girona), Matito, Crespo-Otero, Montero-Campillo (asked Martí).
 - **Home hero**: DONE 2026-12-07 — animated canvas (hero.js, option D1 dark; light variant via `data-theme="light"` on `#hero-anim`). Respects prefers-reduced-motion (starts paused, Play button); noscript fallback = old static figure assets/research-fig-cba.png (still used on Research page and Home card).
 - Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
 - Old files kept: `assets/MGimf-2025-Photo.png` (unused), `scripts/fetch-tocs.py`.

@@ -50,8 +50,8 @@ def cite(p, tocs):
     if p['volume']:
         s += ', <i>' + p['volume'] + '</i>'
         if p['issue']:
-            s += ' (' + p['issue'].replace('-', '–') + ')'
-        pg = p['article_number'] or (p['first_page'] + ('–' + p['last_page'] if p['last_page'] else ''))
+            s += ' (' + p['issue'] + ')'
+        pg = p['article_number'] or (p['first_page'] + ('-' + p['last_page'] if p['last_page'] else ''))
         if pg:
             s += ', ' + pg
     elif 'Dalton' in p['journal_abbr']:

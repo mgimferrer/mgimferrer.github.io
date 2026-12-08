@@ -1,4 +1,4 @@
-// Home hero: cartoon animation of an H atom passing from X to Y (X–H···Y → X···H–Y and back).
+// Home hero: cartoon animation of an H atom passing from X to Y (X-H···Y → X···H-Y and back).
 // Spheres = atoms, orange lens + two electrons = the bond. Purely illustrative, not to scale.
 (function () {
   'use strict';
@@ -18,10 +18,10 @@
     return { hx: hx, hy: hy, t: t, bX: ease((205 - (hx - XP)) / 70), bY: ease((205 - (YP - hx)) / 70) };
   }
   function caption(st) {
-    if (st.bX > 0.75) return 'X–H bond';
-    if (st.bY > 0.75) return 'H–Y bond';
-    if (st.bX > 0.05 && st.bX >= st.bY) return 'X–H bond breaking';
-    if (st.bY > 0.05) return 'H–Y bond forming';
+    if (st.bX > 0.75) return 'X-H bond';
+    if (st.bY > 0.75) return 'H-Y bond';
+    if (st.bX > 0.05 && st.bX >= st.bY) return 'X-H bond breaking';
+    if (st.bY > 0.05) return 'H-Y bond forming';
     return 'bond broken';
   }
 
@@ -35,7 +35,7 @@
 
   var meter = document.createElement('div');
   meter.className = 'hero-meter';
-  meter.innerHTML = '<span class="cap"></span><span>X–H</span><span class="bar"><i class="a"></i></span><span>H–Y</span><span class="bar"><i class="b"></i></span><button type="button" class="pp" aria-label="Pause animation">Pause</button>';
+  meter.innerHTML = '<span class="cap"></span><span>X-H</span><span class="bar"><i class="a"></i></span><span>H-Y</span><span class="bar"><i class="b"></i></span><button type="button" class="pp" aria-label="Pause animation">Pause</button>';
   host.appendChild(meter);
   var capEl = meter.querySelector('.cap'), aEl = meter.querySelector('.a'), bEl = meter.querySelector('.b'), btn = meter.querySelector('.pp');
 
