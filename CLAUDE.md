@@ -40,6 +40,8 @@ assets/               portrait.jpg, research figures, favicon.svg, tocs/ (graphi
 sitemap.xml, robots.txt, _config.yml (Jekyll excludes CLAUDE.md and scripts/), .gitignore
 ```
 
+Assets are linked with a cache-busting query (`script.js?v=YYYYMMDD`, same for style.css, hero.js, publications.js): bump the date in all pages when changing them, so visitors do not keep a stale copy.
+
 Header/nav/footer are duplicated in every page (no templating). When changing nav or footer, edit **all 8 pages**. Active page = `class="on" aria-current="page"` on its nav link.
 
 ## Design system
