@@ -40,7 +40,7 @@ assets/               portrait.jpg, research figures, favicon.svg, tocs/ (graphi
 sitemap.xml, robots.txt, _config.yml (Jekyll excludes CLAUDE.md and scripts/), .gitignore
 ```
 
-Assets are linked with a cache-busting query (`script.js?v=YYYYMMDD`, same for style.css, hero.js, publications.js): bump the date in all pages when changing them, so visitors do not keep a stale copy.
+Assets are linked with a cache-busting query (`script.js?v=YYYYMMDD` (currently 20261209), same for style.css, hero.js, publications.js): bump the date in all pages when changing them, so visitors do not keep a stale copy.
 
 Header/nav/footer are duplicated in every page (no templating). When changing nav or footer, edit **all 8 pages**. Active page = `class="on" aria-current="page"` on its nav link.
 
@@ -65,7 +65,7 @@ Graphical abstracts are shown by default on publications.html (button hides them
 
 - Position: postdoc, Göttingen, since 01/08/2023 (group of R. A. Mata); co-PI of VolkswagenStiftung NEXT – Quantum Biology project **ELECTRA** (2026–2030, WP1 leader), which funds his position since 03/2026.
 - h-index 18 (Google Scholar), 17 (Scopus, 713 citations). 35 papers: 15 first author, 7 corresponding.
-- Research stays: Saarland (2020 and 2022, 3 months each, HPC-Europa3), UC Berkeley (4 months, 2020, MOB2019), DIPC Donostia (3 months, 2017), QMUL London (3 months, 2015).
+- Research stays: Saarland (2021 and 2022, 3 months each, HPC-Europa3; the CVA says 2020 by typo, Martí confirmed 2021 on 2026-12-08), UC Berkeley (4 months, 2020, MOB2019), DIPC Donostia (3 months, 2017), QMUL London (3 months, 2015).
 - Supervision: formal co-supervisor of L. Schiebel and M. Breitenbach (PhD), 3 MSc + 2 BSc theses; substitute lecturer BSc/MSc theoretical chemistry (~100 h).
 - Talks: Sorbonne Université invited seminar 09/10/2026; CBOND2026 (08–11/09/2026), DFT2026 (23–27/08/2026), ESPA2026 (30/06–03/07/2026); ICDM10 and POMMESS 2025 invited; WATOC2025 selected 18 of 109.
 
@@ -73,11 +73,11 @@ Graphical abstracts are shown by default on publications.html (button hides them
 
 - **CV PDF**: Martí will generate a public CV later; add nothing until then (button stays commented out in about.html).
 - **Funding amount**: old site 362,680 €; CVA 372,680 € (total 1,980,210 €). Site states no amount until confirmed.
-- **Saarland stays**: keep as in the proposal (2020, 2022) but Martí thinks the first may be 2021 (first HPC-Europa3 fellowship) — recheck.
+- **Saarland stays**: 2021 and 2022 (confirmed by Martí; CVA typo). No extra collaborators to add (confirmed).
 - ISIS / Oviedo / Sorbonne / RWTH notes are inferred from the CVA — Martí will check. Salerno is listed with no person/topic (none needed).
 - APOST-3D GitHub link added: https://github.com/mgimferrer/APOST3D
 - **News wording**: DONE 2026-12-08, warm but simple tone (all 14 items rewritten by Martí's request). Keep this tone for new items (news.html full list; Home shows the newest 5 in index.html).
-- **Collaborations list** (2026-12-08): Göttingen (Alcarazo, Meyer, Mata, M. Fischer), MPI-NAT (Chari, Jayatilaka), Girona (Salvador, Poater), UC Berkeley (Head-Gordon), Oviedo, Sorbonne, RWTH Aachen. Salerno and ISIS removed. Possibly missing: Andrada (Saarland), Solà (Girona), Matito, Crespo-Otero, Montero-Campillo (asked Martí).
+- **Collaborations list** (2026-12-08): Göttingen (Alcarazo, Meyer, Mata, M. Fischer), MPI-NAT (Chari, Jayatilaka), Girona (Salvador, Poater), UC Berkeley (Head-Gordon), Oviedo, Sorbonne, RWTH Aachen. Salerno and ISIS removed. Martí confirmed no extra collaborators are needed.
 - **Home hero**: DONE 2026-12-07 — animated canvas (hero.js, option D1 dark; light variant via `data-theme="light"` on `#hero-anim`). Respects prefers-reduced-motion (starts paused, Play button); noscript fallback = old static figure assets/research-fig-cba.png (still used on Research page and Home card).
 - Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
 - Old files kept: `assets/MGimf-2025-Photo.png` (unused), `scripts/fetch-tocs.py`.

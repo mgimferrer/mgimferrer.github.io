@@ -33,7 +33,7 @@
     var locations = [
       { ll: [51.537, 9.923], t: 'current', p: '<strong>University of Göttingen</strong><br>Postdoctoral researcher (Aug 2023-present)<br>Institute of Physical Chemistry<br>Computational Chemistry &amp; Biochemistry Group<br><em>CCBC group</em>' },
       { ll: [41.979, 2.821], t: 'phd', p: '<strong>University of Girona</strong><br>BSc (2016) · MSc (2017) · PhD (2023)<br>Research assistant (2016-2018) · FI fellow (2018-2023)<br><em>Group of Prof. Pedro Salvador</em>' },
-      { ll: [49.235, 7.003], t: 'stay', p: '<strong>Universität des Saarlandes</strong><br>Research stays (2020, 2022)<br>Chemical bonding in Lewis acid/base adducts &amp; 1,3-diradicaloids<br><em>Group of Prof. D. M. Andrada · HPC-Europa3</em>' },
+      { ll: [49.235, 7.003], t: 'stay', p: '<strong>Universität des Saarlandes</strong><br>Research stays (2021, 2022)<br>Chemical bonding in Lewis acid/base adducts &amp; 1,3-diradicaloids<br><em>Group of Prof. D. M. Andrada · HPC-Europa3</em>' },
       { ll: [37.872, -122.273], t: 'stay', p: '<strong>University of California, Berkeley</strong><br>Research stay · 4 months (2020)<br>Oxidation-state localized orbitals implemented in Q-Chem<br><em>Group of Prof. Martin Head-Gordon · MOB2019</em>' },
       { ll: [43.318, -1.981], t: 'stay', p: '<strong>Donostia International Physics Center</strong><br>Research stay · 3 months (2017)<br><em>Group of Prof. Eduard Matito · DIPC fellowship</em>' },
       { ll: [51.524, -0.040], t: 'stay', p: '<strong>Queen Mary University of London</strong><br>Research stay · 3 months (2015)<br>Nonadiabatic quantum dynamics of excited states<br><em>Group of Dr. Rachel Crespo-Otero · Erasmus+</em>' },
