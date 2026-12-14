@@ -752,5 +752,16 @@
         "Poater, A."
       ]
     }
+  ],
+  "preprints": [
+    {
+      "id": "pre1",
+      "doi": "10.26434/chemrxiv.15013840/v1",
+      "year": 2026,
+      "repository": "ChemRxiv",
+      "first_author": "Feng, X.",
+      "title": "Expanding the Q-Chem universe: Multifaceted advances in structure theory and simulation for molecules and materials in Q-Chem 7",
+      "note": "Community paper (256 authors); M. Gimferrer contributed the chemical bonding tools. Not counted in the publication totals."
+    }
   ]
 }

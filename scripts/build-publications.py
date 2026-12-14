@@ -94,6 +94,16 @@ def main():
                    % (p['num'], ' '.join(roles), attr, p['num'], cite(p, tocs)))
     flush()
 
+    # Preprints (listed first, not counted in the totals)
+    pre = json.load(open(JSON_PATH, encoding='utf-8')).get('preprints', [])
+    if pre:
+        items = []
+        for i, q in enumerate(pre, 1):
+            items.append('<li id="%s" data-r="all"><span class="no">P%d</span><span class="ref">%s et al. %s. <i>%s</i> <b>%d</b>, preprint. <a class="doi" href="https://doi.org/%s" rel="noopener">DOI</a></span></li>'
+                         % (q['id'], i, esc(q['first_author']), esc(q['title']), esc(q['repository']), q['year'], q['doi']))
+        out.insert(0, '<div class="yr"><span>Preprints</span><small>%d preprint%s, not counted below</small></div>\n<ul class="pubs">\n%s\n</ul>'
+                   % (len(pre), '' if len(pre) == 1 else 's', '\n'.join(items)))
+
     page = open(PAGE, encoding='utf-8').read()
     counts = '%d publications · %d as first author · %d as corresponding author (*).' % (len(pubs), first, corr)
     page = re.sub(r'(<!-- COUNTS:START -->).*?(<!-- COUNTS:END -->)', r'\g<1>' + counts + r'\g<2>', page, flags=re.S)
