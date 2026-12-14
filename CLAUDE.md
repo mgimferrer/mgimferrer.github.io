@@ -79,5 +79,6 @@ Graphical abstracts are shown by default on publications.html (button hides them
 - **News wording**: DONE 2026-12-08, warm but simple tone (all 14 items rewritten by Martí's request). Keep this tone for new items (news.html full list; Home shows the newest 5 in index.html).
 - **Collaborations list** (2026-12-08): Göttingen (Alcarazo, Meyer, Mata, M. Fischer), MPI-NAT (Chari, Jayatilaka), Girona (Salvador, Poater), UC Berkeley (Head-Gordon), Oviedo, Sorbonne, RWTH Aachen. Salerno and ISIS removed. Martí confirmed no extra collaborators are needed.
 - **Home hero**: DONE 2026-12-07 — animated canvas (hero.js, option D1 dark; light variant via `data-theme="light"` on `#hero-anim`). Respects prefers-reduced-motion (starts paused, Play button); noscript fallback = old static figure assets/research-fig-cba.png (still used on Research page and Home card).
+- **Q-Chem 7 preprint** (ChemRxiv, doi 10.26434/chemrxiv.15013840/v1, posted 2026-12-13, 256 authors, Martí co-author): linked on the Software page (Q-Chem card) and in the news (Dec 2026). NOT added to the publication list/counts (preprint). Update the links when the journal version appears.
 - Optional ideas: show TOC thumbnails on Research page; self-host fonts; "Open positions" block when a group exists.
 - Old files kept: `assets/MGimf-2025-Photo.png` (unused), `scripts/fetch-tocs.py`.
